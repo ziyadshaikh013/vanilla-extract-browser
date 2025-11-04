@@ -2,6 +2,8 @@
 
 A web-based playground for testing CSS generation with theme interpolation.
 
+**Live Demo**: https://6909456df5c18eb41ce9129d--vanilla-extract-browser.netlify.app/
+
 ## Motivation
 
 @vanilla-extract/css is a great library for projects at any scale but it works primarily with build tools like vite, webpack etc. So I dug a little deeper and peeked inside it's amazing source code, you can read more about it here [Anatomy of a package](https://dev.to/ziyad_h/anatomy-of-a-package-vanilla-extractcss-588e). Once I understood the code then I realized that it could be used in browser or any js environment as a matter of fact, and generate css on demand if correct input is provided. This repository is a PoC for a browser based css generation on demand from js objects. Try it out and let me know what you think.
